@@ -1,3 +1,5 @@
+This research has been conducted within the framework of ethical guidelines. The findings were communicated to the Qoder team on November 6, 2026. A 90-day statutory period has been granted for the company to remediate the identified vulnerabilities. Upon the expiration of this period, this report will be published to inform the public. Presented by YGCODES.
+
 ```           YGCODES ALL RİGHT RESERVED  : Project 3044
 ################################################################################
 #                                                                              #

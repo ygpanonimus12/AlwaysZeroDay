@@ -1,0 +1,18 @@
+﻿# large / binary material - never commit
+*.apk
+*.dex
+*.so
+*.a
+*.zip
+*.ab
+
+# raw analysis trees
+deep/
+extracted/
+decompiled/
+tools/
+publish/
+
+# scratch
+_pmerge.txt
+
